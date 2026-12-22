@@ -10,11 +10,15 @@ automate the process so nobody has to do it by hand again.
 - Building dashboards and reporting in Power BI
 - Evaluating and improving generative AI outputs
 
-## Currently building
-An applied AI initiative for my MBA, designed around a real workflow
-problem from my own work in financial operations: where AI fits, what it
-should automate, and how to measure whether it actually helps.
-*In the planning phase. Repo coming soon.*
+## Recent projects
+**[Invoice Matching in SQL](https://github.com/bri-sourcey/invoice-matching-sql)**
+SQL checks that compare invoices with purchase orders and receiving records
+to catch wrong prices, overbilled quantities, and duplicates. Built on
+fictional data, with my MBA group's AI invoice pilot proposal as background.
+
+**[Quantified Self: Two Years of My AI Usage in Snowflake](https://github.com/bri-sourcey/Quantified-Self-Two-Years-of-My-AI-Usage-in-Snowflake)**
+Two years of my own AI usage exports, combined in Snowflake and queried for
+spend by month, usage by weekday and hour, and top model each month.
 
 ## Background
 Teacher → legal → insurance data → financial analytics.
@@ -27,4 +31,4 @@ analytics.
 - BA, English Literature
 
 ## Tools
-`SQL` · `Python` · `Power BI` · `Power Query` · `Excel / VBA`
+`SQL` · `Snowflake` · `Python` · `Power BI` · `Power Query` · `Excel / VBA` · `MS Access`
