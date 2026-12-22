@@ -11,6 +11,12 @@ automate the process so nobody has to do it by hand again.
 - Evaluating and improving generative AI outputs
 
 ## Recent projects
+**[Vendor Totals: Multi-File Consolidation Macro](https://github.com/bri-sourcey/vendor-totals-macro)**
+Excel VBA macro that opens every vendor workbook in a folder, standardizes
+their inconsistent tabs, and rebuilds the totals, summaries, and one GL
+import file from the line items. Logs anything it can't process. Built on
+synthetic data and checked against independently calculated totals.
+
 **[Invoice Matching in SQL](https://github.com/bri-sourcey/invoice-matching-sql)**
 SQL checks that compare invoices with purchase orders and receiving records
 to catch wrong prices, overbilled quantities, and duplicates. Built on
