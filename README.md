@@ -26,11 +26,13 @@ fictional data, with my MBA group's AI invoice pilot proposal as background.
 Two years of my own AI usage exports, combined in Snowflake and queried for
 spend by month, usage by weekday and hour, and top model each month.
 
-### Current project: Movie Rating Prediction Model
+## Current Project: Movie Rating Prediction Model
+Can what's known before a movie's release predict how audiences will rate it? 
 
-Can what's known before a movie's release predict how audiences will rate it? I'm building a Python model to find out, using only pre-release information such as director and genre. Once it's working, I'll predict ratings for upcoming movies and score those predictions after release.
+I'm building a Python model to find out, using only pre-release information such as director and genre. Once it's working, I'll predict ratings for upcoming movies and score those predictions after release.
 
 **Status:** In progress (environment set up, choosing a dataset)
+
 **Tools:** Python, pandas, matplotlib, Jupyter, VS Code
 
 ## Background
